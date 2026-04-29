@@ -57,7 +57,7 @@ The dataset includes organizations from:
 
 # Key Findings
 
-## ✔ Higher Security Maturity in Insured Organizations
+## Higher Security Maturity in Insured Organizations
 
 Organizations with cyber insurance demonstrated:
 
@@ -72,7 +72,7 @@ Organizations with cyber insurance demonstrated:
 | Insured Organizations | 67% |
 | Non-Insured Organizations | 55% |
 
-## ✔ Behavioral Changes After Insurance Adoption
+## Behavioral Changes After Insurance Adoption
 
 The research identified measurable behavioral shifts after purchasing cyber insurance.
 
@@ -88,7 +88,7 @@ The research identified measurable behavioral shifts after purchasing cyber insu
 
 These findings suggest possible **moral hazard effects** associated with cyber insurance reliance.
 
-## ✔ Security Control Gap Analysis
+## Security Control Gap Analysis
 
 The study identified major discrepancies between:
 
